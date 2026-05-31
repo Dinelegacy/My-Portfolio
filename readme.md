@@ -1,6 +1,6 @@
 # Portfolio - Jalal-Dine Karim
 
-Welcome to my personal frontend developer portfolio! This project showcases my skills in creating **modern, responsive, and interactive web interfaces** using HTML, CSS, and JavaScript.  
+Welcome to my personal frontend developer portfolio! This project showcases my skills in creating **modern, responsive, and interactive web interfaces** using HTML5, CSS3,  
 
 ---
 
